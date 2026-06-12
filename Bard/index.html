@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Bardo</title>
+    <link rel="stylesheet" href="/css/login.css">
+    <link rel="shortcut icon" href="/logos/Logo.svg" type="image/x-icon">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+
+
+</head>
+
+<body>
+    <main class="container">
+
+        <a href="/pages/main.html">
+            <img id="logo_branco" class="logo" src="/logos/Logo_branca.svg">
+        </a>
+
+        <div class="black-panel">
+        </div>
+
+        <form class="login-form">
+            <h1>Login</h1>
+            <div class="input-box">
+                <input type="email" placeholder=" ">
+                <label>Usuário</label>
+                <i class="user-icon" data-lucide="user-round"></i>
+            </div>
+            <div class="input-box">
+                <input type="password" id="password" placeholder=" ">
+                <label>Senha</label>
+                <button type="button" id="toggleBtn"><i id="password-icon" data-lucide="eye"></i></button>
+            </div>
+            
+            <div class="login">
+               <a href="/pages/main.html"> <button type="button"> Login</button> </a>
+            </div>
+        
+            <div class="remember-forgot">
+                <a href="#" id="forgot-password-btn">Esqueceu sua senha?</a>
+            </div>
+
+            <div class="register-link">
+                Não tem uma conta?
+                <a href="#" id="registerBtn">Cadastre-se</a>
+            </div>
+
+        </form>
+        <form class="register-form">
+            <h1>Cadastro</h1>
+
+            <div class="input-box">
+                <input type="text" placeholder=" ">
+                <label>Usuário</label>
+                <i class="user-icon" data-lucide="user-round"></i>
+            </div>
+
+            <div class="input-box">
+                <input type="email" placeholder=" ">
+                <label>Email</label>
+                <i data-lucide="mail"></i>  
+            </div>
+
+            <div class="input-box">
+                <input type="password" id="register-password" placeholder=" ">
+                <label>Senha</label>
+                <button type="button" id="register-toggleBtn"><i id="password-icon" data-lucide="eye"></i></button>
+            </div>
+            
+            <div class="input-box">
+                <input type="password" id="register-confirm-password" placeholder=" ">
+                <label>Confirmar Senha</label>
+                <button type="button" id="register-confirm-toggleBtn"><i id="confirm-password-icon" data-lucide="eye"></i></button>
+            </div>
+            <div class="register">
+            <button type="submit">Cadastrar</button>
+            </div>
+            
+            <div class="login-link">
+                Já tem uma conta?
+                <a href="#" id="loginBtn">Entrar</a>
+            </div>
+
+        </form>
+
+            <form class="forgot-form">
+                <h1>Esqueceu sua senha?</h1>
+
+                <p>Digite seu email para receber um código de recuperação.</p>
+
+                <div class="input-box">
+                    <input type="email" id="recovery-email" placeholder=" " required />
+                    <label>Email</label>
+                </div>
+
+                <div class="register">
+                    <button id="send-code-btn" type="button">
+                        Enviar código
+                    </button>
+                </div>
+
+                <p class="login-link">
+                    <a href="#" id="back-to-login">Voltar ao login</a>
+                </p>
+            </form>
+
+    </main>
+
+    <script src="/js/login.js"></script>
+    
+</body>
+
+</html>

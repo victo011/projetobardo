@@ -1,0 +1,453 @@
+/* =====================
+   Variáveis
+===================== */
+
+:root {
+    --bg-color: #F8F6F9;
+
+    --color-black: #000;
+    --color-white: #fff;
+
+    --transition-fast: .25s ease;
+    --transition-normal: .5s ease;
+    --transition-slow: .8s ease;
+    --input-width: 15vw;
+
+    --shadow:
+        rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+
+
+/* =====================
+   RESET
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    outline: 0px solid red !important;
+}
+
+/* =====================
+   LAYOUT PRINCIPAL
+===================== */
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+}
+
+.container {
+    position: relative;
+    overflow: hidden;
+
+    width: 65vw;
+    height: 32vw;
+
+    display: flex;
+
+    background-color: var(--color-white);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+/* =====================
+   PAINEL PRETO
+===================== */
+
+.black-panel {
+    position: absolute;
+
+    top: -100%;
+    right: -100%;
+
+    width: 200%;
+    height: 200%;
+
+    background: var(--color-black);
+
+    transform: rotate(45deg);
+
+    z-index: 2;
+
+    transition: transform var(--transition-slow);
+}
+
+.black-panel.active {
+    transform: translateX(-50%) rotate(-45deg);
+}
+
+.black-panel img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =====================
+   LOGO
+===================== */
+
+#logo_branco {
+    position: absolute;
+
+    width: 55px;
+    height: 55px;
+
+    top: 5%;
+    left: 90%;
+
+    z-index: 3;
+
+    transform-origin: center;
+    transform:
+        rotate(360deg);
+
+    transition:
+        left var(--transition-slow),
+        transform var(--transition-slow);
+
+    animation: logo-carregamento 1s ease;
+}
+
+#logo_branco.active {
+    left: 5%;
+    transform:
+        rotate(-780deg);
+}
+
+
+@keyframes logo-carregamento {
+    from {
+        transform: rotate(-360deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =====================
+   FORMULÁRIOS
+===================== */
+.forgot-form,
+.login-form,
+.register-form {
+    position: absolute;
+
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding-left: 0%;
+    gap: 16px;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transition:
+        opacity .6s ease,
+        transform .6s ease;
+}
+
+.login-form {
+    transform: translateX(0);
+}
+
+.register-form {
+    right: 0;
+}
+
+.forgot-form{ 
+    left: 0;
+}
+
+.login-form.active,
+.register-form.active,
+.forgot-form.active{
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: all;
+}
+
+.forgot-form p,
+.forgot-form.active p{
+    width: 75%;
+    text-align: justify;
+    text-justify: inter-word;
+    max-width: 300px;
+}
+
+.container h1 {
+    font-size: 28px;
+}
+
+.login-link{
+    display: flex;
+    justify-content: center;
+}
+
+/* =====================
+   INPUTS
+===================== */
+
+.input-box {
+    position: relative;
+    margin-top: 5%;
+}
+
+.input-box input {
+    width: var(--input-width);
+    background-color: transparent;
+    border: none;
+    color: var(--color-black);
+    border-bottom: 3px solid black;
+
+    padding-right: 10%;
+}
+
+.input-box label {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    transition: all 0.3s ease;
+    color: black;
+}
+
+.input-box input:focus~label,
+.input-box input:not(:placeholder-shown)~label {
+    top: 0;
+    transform: translateY(-100%);
+}
+
+.input-box svg {
+    position: absolute;
+    top: -20%;
+    right: 0%;
+    
+}
+
+.input-box.error input {
+    border-bottom: 3px solid red;
+}
+
+.input-box.error label {
+    color: red;
+}
+
+.input-box.error svg{
+    color: red;
+}
+
+.user-icon {
+    stroke-width: 0;
+    fill: black;
+}
+
+/* =====================
+   BOTÕES DE ÍCONE
+===================== */
+
+#register-confirm-toggleBtn,
+#register-toggleBtn,
+#toggleBtn {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+}
+#register-confirm-toggleBtn:hover,
+#register-toggleBtn:hover,
+#toggleBtn:hover {
+    opacity: 0.7;
+}
+
+/* =====================
+   LINKS
+===================== */
+
+.remember-forgot {
+    margin-top: 5%;
+}
+
+.remember-forgot a {
+    text-decoration: none;
+    color: black;
+}
+
+.remember-forgot a:hover {
+    text-decoration: none;
+}
+
+.login-link,
+.register-link {
+    margin-top: 5%;
+}
+
+.login-link a,
+.register-link a {
+    text-decoration: none;
+}
+
+/* =====================
+   BOTÕES PRINCIPAIS
+===================== */
+
+.register,
+.login {
+    margin-top: 5%;
+    width: var(--input-width);
+    height: 35px;
+    padding: 0% 0% 0% 0%;
+}
+
+.register button,
+.login button {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.register button:hover,
+.login button:hover {
+    opacity: .9;
+}
+
+
+
+/* =====================
+   RESPONSIVO
+===================== */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        max-width: 400px;
+        min-height: 550px;
+        height: auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .black-panel {
+        display: none;
+
+    }
+
+    .logo {
+        position: fixed;
+        top: 0%;
+        scale: 0.8;
+        transform: rotate(420deg);
+    }
+
+    
+    #logo_branco {
+        position: absolute;
+
+        width: 45px;
+        height: 45px;
+
+        top: 16px;
+        right: 16px;
+        left: auto;
+
+        z-index: 100;
+
+        opacity: 1;
+        transition: opacity .2s ease;
+    }
+
+    .container.transitioning #logo_branco{
+        opacity: 0;
+    }
+
+    .login-form,
+    .register-form {
+        position: absolute;
+
+        width: 100%;
+        height: 80%;
+
+        left: 0;
+        top: 0;
+
+        transition:
+            transform .6s ease,
+            opacity .4s ease;
+    }
+
+    .login-form {
+        opacity: 1;
+        z-index: 2;
+        transform: translateY(0);
+        pointer-events: all;
+    }
+
+    .register-form {
+        opacity: 0;
+        z-index: 1;
+        transform: translateY(100%);
+        pointer-events: all;
+    }
+
+    .container.mobile-register .login-form {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+
+    .container.mobile-register .register-form {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    .input-box {
+        width: 80%;
+    }
+
+    .input-box input {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .login,
+    .register {
+        width: 80%;
+        height: 10%;
+    }
+
+    .container h1 {
+        margin-top: 0;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        width: 80vw;
+        height: 40vw;
+        max-height: 500px;
+        max-width: 900px;
+    }
+}

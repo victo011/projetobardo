@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="/css/style.css">
+     <link rel="shortcut icon" href="/logos/Logo.svg" type="image/x-icon">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        </style>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <title>Bard</title>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <nav>
+
+        <!-- ESQUERDA -->
+        <div class="mobile-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+
+        <!-- CENTRO -->
+        <div class="logo-container">
+            <a href="/pages/main.html">
+            <img src="/logos/Bard.svg" alt="Bard" class="desktop-logo">
+            <img src="/logos/Logo.svg" alt="Logo-mobile" class="mobile-logo">
+            </a>
+        </div>
+
+        <!-- DIREITA -->
+        <div class="login">
+            <a href="/index.html">
+            <i data-lucide="users-round"></i>
+            </a>
+        </div>
+
+    </nav>
+
+    <!-- MENU LATERAL -->
+   <aside class="sidebar">
+
+    <div class="sidebar-content">
+        
+        <a href="/index.html" class="sidebar-item">
+            <i data-lucide="house"></i>
+            <span>Início</span>
+        </a>
+
+        <div class="sidebar-dropdown">
+
+            <button class="dropdown-btn">
+
+                <div class="dropdown-left">
+                    <i data-lucide="calendar-days"></i>
+                    <span>Atividades</span>
+                </div>
+
+                <i data-lucide="chevron-down" class="arrow"></i>
+
+            </button>
+
+            <div class="dropdown-content">
+                <a href="#">Pendentes</a>
+                <a href="#">Concluídas</a>
+                <a href="#">Entregues</a>
+            </div>
+
+        </div>
+
+        <div class="sidebar-dropdown">
+
+            <button class="dropdown-btn">
+
+                <div class="dropdown-left">
+                    <i data-lucide="graduation-cap"></i>
+                    <span>Professores</span>
+                </div>
+
+                <i data-lucide="chevron-down" class="arrow"></i>
+
+            </button>
+
+            <div class="dropdown-content">
+                <a href="#">Mikael Rosa</a>
+                <a href="/pages/professores/glaucio/glaucio.html" target="_blank">Glaucio Werlley</a>
+                <a href="#">Karla Haryanna</a>
+            </div>
+
+        </div>
+
+        <a href="#" class="sidebar-item">
+            <i data-lucide="newspaper"></i>
+            <span>Notícias</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i data-lucide="calendar"></i>
+            <span>Calendário</span>
+        </a>
+
+        <div class="bug-report">
+            <a href="#" class="sidebar-item">
+            <i data-lucide="bug"></i>
+            <span>Relatos de Bugs</span>
+        </a>
+    </div>
+
+
+    </div>
+
+    <div class="sidebar-user">
+
+        <img src="/imagens/glaucio.jpg" alt="Avatar">
+
+        <div class="user-info">
+            <h4>Visitante</h4>
+            <p>Fazer Login</p>
+        </div>
+
+    </div>
+
+</aside>
+
+</header>
+
+<!-- ================= MAIN ================= -->
+
+<main class="home-main">
+
+    <!-- ================= TOPO ================= -->
+
+    <section class="layout">
+
+        <!-- ================= CALENDÁRIO ================= -->
+
+        <section class="calendar-container">
+
+            <!-- ESQUERDA -->
+            <div class="calendar-info">
+
+                <div>
+                    <h2 class="day-number"></h2>
+                    <p class="day-name"></p>
+                </div>
+
+                <div class="events">
+                    <p>Aula do dia:</p>
+
+                    <ul>
+                        <li>Algoritmo e lógica de programação</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- DIREITA -->
+            <div class="calendar-grid">
+
+                <div class="calendar-header">
+
+                    <button class="button-left">
+                        <i data-lucide="chevron-left"></i>
+                    </button>
+
+                    <h3 class="month-year"></h3>
+
+                    <button class="button-right">
+                        <i data-lucide="chevron-right"></i>
+                    </button>
+
+                </div>
+
+                <div class="week-days">
+                    <span>Dom</span>
+                    <span>Seg</span>
+                    <span>Ter</span>
+                    <span>Qua</span>
+                    <span>Qui</span>
+                    <span>Sex</span>
+                    <span>Sáb</span>
+                </div>
+
+                <div class="days"></div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= PAINEL ================= -->
+
+        <aside class="right-painel">
+
+            <div class="header-top">
+
+                <div class="button-alert">
+                    <i data-lucide="badge-alert"></i>
+                </div>
+
+                <h2>QUADRO DE AVISOS</h2>
+
+            </div>
+
+            <div class="notices-container">
+
+                <!-- CARD AVISO 1 -->
+                <div class="notice">
+
+                    <div class="notices-header">
+
+                        <span class="notice-type">
+                            PROVA
+                        </span>
+
+                        <span class="notice-date">
+                            30/01
+                        </span>
+
+                        <p class="notice-description">
+                            Descrição da prova
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD AVISO 2 -->
+                <div class="notice">
+
+                    <div class="notices-header">
+
+                        <span class="notice-type">
+                            TRABALHO
+                        </span>
+
+                        <span class="notice-date">
+                            21/09
+                        </span>
+
+                        <p class="notice-description">
+                            Descrição do trabalho
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD AVISO 3 -->
+                <div class="notice">
+
+                    <div class="notices-header">
+
+                        <span class="notice-type">
+                            ATIVIDADE
+                        </span>
+
+                        <span class="notice-date">
+                            07/10
+                        </span>
+
+                        <p class="notice-description">
+                            Descrição da atividade
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </section>
+    <!-- ================= DIVISOR ================= -->
+
+    <div class="section-divider">
+
+    <div class="divider-line"></div>
+
+    <div class="divider-content">
+
+        <i data-lucide="newspaper"></i>
+
+        <span>INFORMATIVO</span>
+
+    </div>
+
+    <div class="divider-line"></div>
+
+</div>
+
+    <!-- ================= CARDS ================= -->
+
+    <section class="featured-news">
+
+        <!-- CARD 1 -->
+        <article class="news-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+                alt=""
+            >
+
+            <div class="card-overlay"></div>
+
+            <div class="card-content">
+
+                <span class="card-tag">
+                    PROVA
+                </span>
+
+                <h3>
+                    Avaliação de Matemática
+                </h3>
+
+                <p>
+                    Conteúdo sobre funções e geometria analítica.
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="news-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
+                alt=""
+            >
+
+            <div class="card-overlay"></div>
+
+            <div class="card-content">
+
+                <span class="card-tag">
+                    TRABALHO
+                </span>
+
+                <h3>
+                    Projeto Interdisciplinar
+                </h3>
+
+                <p>
+                    Entrega final marcada para sexta-feira.
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="news-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1200&auto=format&fit=crop"
+                alt=""
+            >
+
+            <div class="card-overlay"></div>
+
+            <div class="card-content">
+
+                <span class="card-tag">
+                    EVENTO
+                </span>
+
+                <h3>
+                    Feira Tecnológica
+                </h3>
+
+                <p>
+                    Evento acontecerá no auditório principal.
+                </p>
+
+            </div>
+
+        </article>
+
+    </section>
+
+<!-- ================= DIVISOR ================= -->
+
+    <div class="section-divider">
+
+    <div class="divider-line"></div>
+
+    <div class="divider-content">
+
+        <i data-lucide="graduation-cap"></i>
+
+        <span>PROFESSORES</span>
+
+    </div>
+
+    <div class="divider-line"></div>
+
+</div>
+
+<!-- ================= PROFESSORES ================= -->
+
+    <section class="professores">
+        <div class="professores-header">
+        </div>
+
+        <div class="professores-container">
+
+
+              <!--PROFESSOR 1-->
+              <article class="professor-card">
+                
+            <img src="/imagens/prof_glaucio.jpeg" alt="Professor">
+
+            <div class="professor-info">
+                <h3>Glaucio Werlley</h3>
+                <p>Chat GPT e Gemini</p>
+            </div>
+        </article>
+
+                <!--PROFESSOR 2-->
+                <article class="professor-card">
+            <img src="/imagens/prof_karla.jpeg" alt="Professor">
+
+            <div class="professor-info">
+                <h3>Karla Haryanna</h3>
+                <p>Algoritmos</p>
+            </div>
+        </article>
+
+                <!--PROFESSOR 3-->
+                <article class="professor-card">
+            <img src="/imagens/prof_mikael.jpg" alt="Professor">
+
+            <div class="professor-info">
+                <h3>Mikael Rosa</h3>
+                <p>UX</p>
+            </div>
+        </article>
+
+        </div>
+
+
+    </section>
+
+    <footer>
+        <div id="footer_content">
+            <div id="footer-logo">
+            <a href="#"><img src="/logos/Bard.svg" alt="Bard" class="desktop-logo"></a>
+            <p>Portal mensageiro de notícias.</p>
+            </div>
+        <ul class="footer-list">
+            <h3>UC's</h3>
+            <li>
+                <a href="#" class="footer-link">Algoritmos e Programação</a>
+            </li>
+            <li>
+                <a href="#" class="footer-link">Academia de Futuros Profissionais</a>
+            </li>
+            <li>
+                <a href="#" class="footer-link">IHC e UX</a>
+            </li>
+        </ul>
+
+        <ul class="footer-list">
+            <h3>Suporte</h3>
+            <li>
+                <a href="#" class="footer-link">Sobre nós</a>
+            </li>
+            <li>
+                <a href="#" class="footer-link">Contato</a>
+            </li>
+            <li>
+                <a href="#" class="footer-link">Reporte um bug</a>
+            </li>
+        </ul>
+                <div id="footer_contacts">
+                    <h3>SIGA-NOS</h3>
+                    <div id="footer_social_media">
+                        <a href="#" class="footer-link" id="Whatsapp">
+                            <ion-icon name="logo-whatsapp"></ion-icon>
+                        </a>
+                        <a href="#" class="footer-link" id="Github">
+                            <ion-icon name="logo-github"></ion-icon>
+                        </a>
+                     <a href="#" class="footer-link" id="Linkedin">
+                            <ion-icon name="logo-linkedin"></ion-icon>
+                     </a>
+                    </div>
+                </div>
+        </div>
+        <div id="footer_copyright">
+            &#169
+            2026 BardO. Todos os direitos reservados 
+        </div>
+     </footer>
+
+
+</main>
+
+<!-- ================= SCRIPT ================= -->
+
+<script src="/js/script.js"></script>
+
+</body>
+</html>

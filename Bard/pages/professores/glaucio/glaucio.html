@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/professor.css">
+    <link rel="shortcut icon" href="/logos/favicon.ico" type="image/x-icon">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <title>Bard</title>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <nav>
+
+        <!-- ESQUERDA -->
+        <div class="mobile-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+
+        <!-- CENTRO -->
+        <div class="logo-container">
+            <a href="/pages/main.html">
+            <img src="/logos/Bard.svg" alt="Bard" class="desktop-logo">
+            <img src="/logos/Logo.svg" alt="Logo-mobile" class="mobile-logo">
+            </a>
+        </div>
+
+        <!-- DIREITA -->
+        <div class="login">
+            <i data-lucide="users-round"></i>
+        </div>
+
+    </nav>
+
+    <!-- MENU LATERAL -->
+   <aside class="sidebar">
+
+    <div class="sidebar-content">
+
+        <a href="#" class="sidebar-item">
+            <i data-lucide="house"></i>
+            <span>Início</span>
+        </a>
+
+        <div class="sidebar-dropdown">
+
+            <button class="dropdown-btn">
+
+                <div class="dropdown-left">
+                    <i data-lucide="calendar-days"></i>
+                    <span>Atividades</span>
+                </div>
+
+                <i data-lucide="chevron-down" class="arrow"></i>
+
+            </button>
+
+            <div class="dropdown-content">
+                <a href="#">Pendentes</a>
+                <a href="#">Concluídas</a>
+                <a href="#">Entregues</a>
+            </div>
+
+        </div>
+
+        <div class="sidebar-dropdown">
+
+            <button class="dropdown-btn">
+
+                <div class="dropdown-left">
+                    <i data-lucide="graduation-cap"></i>
+                    <span>Professores</span>
+                </div>
+
+                <i data-lucide="chevron-down" class="arrow"></i>
+
+            </button>
+
+            <div class="dropdown-content">
+                <a href="/pages/professores/mikael/mikael.html">Mikael Rosa</a>
+                <a href="/pages/professores/glaucio/glaucio.html">Glaucio Werlley</a>
+                <a href="/pages/professores/karla/karla.html">Karla Haryanna</a>
+            </div>
+
+        </div>
+
+        <a href="#" class="sidebar-item">
+            <i data-lucide="newspaper"></i>
+            <span>Notícias</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i data-lucide="calendar"></i>
+            <span>Calendário</span>
+        </a>
+
+        <div class="bug-report">
+            <a href="#" class="sidebar-item">
+            <i data-lucide="bug"></i>
+            <span>Relatos de Bugs</span>
+        </a>
+    </div>
+
+
+    </div>
+
+    <div class="sidebar-user">
+
+        <img src="/imagens/glaucio.jpg" alt="Avatar">
+
+        <div class="user-info">
+            <h4>Visitante</h4>
+            <p>Fazer Login</p>
+        </div>
+
+    </div>
+
+</aside>
+
+</header>
+
+<main class="professor-page">
+
+    <!-- BANNER -->
+
+    <section class="professor-banner">
+        <div class="banner-overlay"></div>
+    </section>
+
+    <!-- PERFIL -->
+
+    <section class="professor-profile">
+
+        <div class="profile-header">
+
+            <div class="profile-avatar">
+                <img src="/imagens/glaucio.jpg" alt="Gláucio Werlley">
+            </div>
+
+            <div class="profile-main">
+
+                <h1>Gláucio Werlley</h1>
+
+                <div class="profile-badge">
+                    <i data-lucide="graduation-cap"></i>
+                    <span>Professor de Algoritmos e Programação</span>
+                </div>
+
+                <p class="professor-description">
+                    Compartilhando conteúdos, atividades,
+                    listas de exercícios, materiais
+                    complementares e orientações para os alunos.
+                </p>
+
+                <div class="social-links">
+
+                        <a href="#" class="footer-link" id="Whatsapp">
+                            <ion-icon name="logo-whatsapp"></ion-icon>
+                        </a>
+                     <a href="#" class="footer-link" id="Linkedin">
+                            <ion-icon name="logo-linkedin"></ion-icon>
+                     </a>
+
+                    <a href="#">
+                        <i data-lucide="mail"></i>
+                    </a>
+
+                        <a href="#" class="footer-link" id="Github">
+                            <ion-icon name="logo-github"></ion-icon>
+                        </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MENU -->
+
+    <section class="portfolio-nav">
+
+        <button class="portfolio-tab active" data-tab="atividades">
+            Atividades
+        </button>
+
+        <button class="portfolio-tab" data-tab="materiais">
+            Materiais
+        </button>
+
+        <button class="portfolio-tab" data-tab="slides">
+            Slides
+        </button>
+
+        <button class="portfolio-tab" data-tab="avisos">
+            Avisos
+        </button>
+
+        <button class="portfolio-tab" data-tab="chat">
+            Chat
+        </button>
+
+        <button class="portfolio-tab" data-tab="sobre">
+            Sobre
+        </button>
+
+    </section>
+
+    <!-- ================= ATIVIDADES ================= -->
+
+    <section class="content-viewer tab-content active" id="atividades">
+
+        <div class="viewer-header">
+
+            <div class="viewer-line"></div>
+
+            <div class="viewer-title">
+                <i data-lucide="clipboard-list"></i>
+                <span>ATIVIDADES</span>
+            </div>
+
+            <div class="viewer-line"></div>
+
+        </div>
+
+        <div class="viewer-grid">
+
+            <article class="content-card">
+
+                <div class="card-icon">
+                    <i data-lucide="file-text"></i>
+                </div>
+
+                <h3>Lista de Exercícios 01</h3>
+
+                <p>
+                    Exercícios introdutórios sobre lógica
+                    de programação e algoritmos.
+                </p>
+
+                <button>Visualizar</button>
+
+            </article>
+
+            <article class="content-card">
+
+                <div class="card-icon">
+                    <i data-lucide="file-code"></i>
+                </div>
+
+                <h3>Projeto HTML</h3>
+
+                <p>
+                    Desenvolvimento de uma página utilizando HTML e CSS.
+                </p>
+
+                <button>Abrir</button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MATERIAIS ================= -->
+
+    <section class="content-viewer tab-content" id="materiais">
+
+        <div class="viewer-header">
+
+            <div class="viewer-line"></div>
+
+            <div class="viewer-title">
+                <i data-lucide="book-open"></i>
+                <span>MATERIAIS</span>
+            </div>
+
+            <div class="viewer-line"></div>
+
+        </div>
+
+        <div class="viewer-grid">
+
+            <article class="content-card">
+
+                <div class="card-icon">
+                    <i data-lucide="file"></i>
+                </div>
+
+                <h3>Apostila de Algoritmos</h3>
+
+                <p>
+                    Material completo utilizado durante o semestre.
+                </p>
+
+                <button>Baixar</button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SLIDES ================= -->
+
+    <section class="content-viewer tab-content" id="slides">
+
+        <div class="viewer-header">
+
+            <div class="viewer-line"></div>
+
+            <div class="viewer-title">
+                <i data-lucide="presentation"></i>
+                <span>SLIDES</span>
+            </div>
+
+            <div class="viewer-line"></div>
+
+        </div>
+
+        <div class="viewer-grid">
+
+            <article class="content-card">
+
+                <div class="card-icon">
+                    <i data-lucide="presentation"></i>
+                </div>
+
+                <h3>Introdução à Programação</h3>
+
+                <p>
+                    Slides apresentados na primeira aula.
+                </p>
+
+                <button>Abrir</button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ================= AVISOS ================= -->
+
+    <section class="content-viewer tab-content" id="avisos">
+
+        <div class="viewer-header">
+
+            <div class="viewer-line"></div>
+
+            <div class="viewer-title">
+                <i data-lucide="bell"></i>
+                <span>AVISOS</span>
+            </div>
+
+            <div class="viewer-line"></div>
+
+        </div>
+
+        <div class="viewer-grid">
+
+            <article class="content-card">
+
+                <div class="card-icon">
+                    <i data-lucide="megaphone"></i>
+                </div>
+
+                <h3>Prova Parcial</h3>
+
+                <p>
+                    A avaliação será realizada na próxima semana.
+                </p>
+
+                <button>Ler</button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CHAT ================= -->
+
+    <section class="content-viewer tab-content" id="chat">
+
+        <div class="viewer-header">
+
+            <div class="viewer-line"></div>
+
+            <div class="viewer-title">
+                <i data-lucide="messages-square"></i>
+                <span>CHAT</span>
+            </div>
+
+            <div class="viewer-line"></div>
+
+        </div>
+
+        <div class="viewer-grid">
+
+            <article class="content-card">
+
+                <div class="card-icon">
+                    <i data-lucide="message-circle"></i>
+                </div>
+
+                <h3>Canal de Dúvidas</h3>
+
+                <p>
+                    Converse diretamente com o professor e tire dúvidas.
+                </p>
+
+                <button>Entrar</button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+
+    <section class="content-viewer tab-content" id="sobre">
+
+        <div class="viewer-header">
+
+            <div class="viewer-line"></div>
+
+            <div class="viewer-title">
+                <i data-lucide="user-round"></i>
+                <span>SOBRE O PROFESSOR</span>
+            </div>
+
+            <div class="viewer-line"></div>
+
+        </div>
+
+        <div class="viewer-grid">
+
+            <article class="content-card">
+
+                <div class="card-icon">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+
+                <h3>Biografia</h3>
+
+                <p>
+                    Professor responsável pelas disciplinas de
+                    Algoritmos, Lógica de Programação e Desenvolvimento Web.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="/js/portfolio.js"></script>
+<script src="/js/script.js"></script>
+</body>
